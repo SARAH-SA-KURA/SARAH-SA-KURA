@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-baby-pink.svg",
+  "backgroundColor": "#fffafd",
+  "foregroundColor": "#654255",
+  "strongColor": "#b85c86",
+  "weakColor": "#dcbac8",
+  "radarColor": "#e58ab0",
+  "growingAnimation": true,
+  "contribColors": [
+    "#fff5f8",
+    "#f8bfd5",
+    "#f49bc1",
+    "#e96eaa",
+    "#c94f8a"
+  ]
+}
