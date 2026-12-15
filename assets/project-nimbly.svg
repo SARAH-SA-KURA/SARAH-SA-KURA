@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="24" fill="#fbecf3"/>
+  <circle cx="554" cy="42" r="90" fill="#f6d2e2"/>
+  <rect x="385" y="52" width="168" height="202" rx="12" fill="#fff" stroke="#5b3b56" stroke-width="5" transform="rotate(5 469 153)"/>
+  <rect x="416" y="87" width="100" height="15" rx="7" fill="#dd8db2" transform="rotate(5 466 94)"/>
+  <rect x="416" y="119" width="104" height="7" rx="3" fill="#e7d8e1" transform="rotate(5 468 122)"/>
+  <rect x="412" y="139" width="92" height="7" rx="3" fill="#e7d8e1" transform="rotate(5 458 142)"/>
+  <rect x="408" y="170" width="74" height="8" rx="4" fill="#a990ad" transform="rotate(5 445 174)"/>
+  <circle cx="459" cy="222" r="18" fill="#f6d2e2"/>
+  <path d="M455 222h9m-4-4v9" stroke="#5b3b56" stroke-width="3" stroke-linecap="round"/>
+  <text x="48" y="95" fill="#38263b" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="800">Nimbly</text>
+  <text x="50" y="133" fill="#76566f" font-family="Arial, Helvetica, sans-serif" font-size="17">A resume, but make it you.</text>
+  <rect x="49" y="168" width="150" height="32" rx="16" fill="#fff" stroke="#e8bfd2"/>
+  <text x="124" y="189" text-anchor="middle" fill="#76566f" font-family="Arial, Helvetica, sans-serif" font-size="14">RESUME BUILDER</text>
+  <text x="50" y="250" fill="#a34f79" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">CLICK TO VISIT ↗</text>
+</svg>
