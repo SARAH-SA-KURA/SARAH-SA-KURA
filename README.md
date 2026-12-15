@@ -4,24 +4,30 @@
 <p align="center"><strong>Full-stack developer · Computer engineering student</strong><br>Morocco</p>
 <p align="center"><img src="./hello-sakura.svg" width="390" alt="Hello, world!"></p>
 
-<p align="center">
-  <a href="https://www.pinterest.com/pin/320248223524212572/"><img src="https://i.pinimg.com/736x/d7/c1/76/d7c176c789d54f1b34442cf523df5453.jpg" width="560" alt="Watch the 34-second video on Pinterest"></a><br>
-  <a href="https://www.pinterest.com/pin/320248223524212572/">▶ &nbsp; Watch on Pinterest · 0:34</a>
-</p>
+I like taking a project from the first sketch in **Figma** to the **SQL** query behind the screen.
 
-### 🌙 whoami
+I recently delivered a desktop app for a client using **React, Laravel, PostgreSQL and Electron**. For **Kleevia**, a clinic management design project, I started with what each person needs to see first. The receptionist needs the next appointment, the doctor needs the patient’s history, and the accountant needs unpaid invoices. I designed a dashboard for each role.
 
-I build web and desktop apps with **React and Laravel**. My favorite part is figuring out what belongs on a screen and how the data behind it should fit together.
+<p align="center"><em>I also crochet. Both hobbies involve counting, following patterns and undoing an entire row because I missed one thing.</em></p>
 
-For Kleevia, a clinic management design, I sketched the same workday from three perspectives. A receptionist needs to see who’s next, a doctor needs a patient’s history, and an accountant needs to know which bills are still open. That gave me three different starting points for the dashboards.
+<h2 align="center">✧ &nbsp; Technical skills &nbsp; ✧</h2>
 
-I’m studying **Java, Oracle and computer networks**, and exploring research in **AI and data science**. Away from my laptop, I like turning a single strand of yarn into something I can wear.
-
-<h2 align="center">✧ &nbsp; My toolkit &nbsp; ✧</h2>
 <p align="center">
   <img width="386" src="https://skillicons.dev/icons?i=react,js,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, HTML, CSS, PHP, Laravel, Java"><br>
   <img width="274" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, Figma">
 </p>
+
+| Area | Skills and tools |
+| :--- | :--- |
+| **Frontend** | React, JavaScript, HTML, CSS, React Router |
+| **Backend & desktop** | PHP, Laravel, REST APIs, Node.js, Electron |
+| **Databases** | Oracle Database, SQL, MySQL, PostgreSQL, MongoDB |
+| **Programming** | Java, JSP, Servlets, object-oriented programming, Python and C fundamentals |
+| **Networking** | LANs, VLANs, IPv4 subnetting, Cisco Packet Tracer |
+| **Design & modeling** | UML, UI/UX design, wireframes, Figma |
+| **Development workflow** | Git, GitHub, Linux basics, Agile, Scrum, Jira |
+
+**Currently learning** · I’m studying how Java servlets handle web requests, working with Oracle Database and practicing VLAN configuration in Cisco Packet Tracer. I’m also exploring AI and data science research.
 
 <h2 align="center">✧ &nbsp; Explore my projects &nbsp; ✧</h2>
 <p align="center">
