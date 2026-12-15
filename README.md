@@ -123,7 +123,7 @@
 <h2 align="center">Academic Survival Mode</h2>
 
 <p align="center">
-  <strong>Current:</strong> Licence in Computer Engineering — High Tech<br>
+  <strong>Current:</strong> License in Computer Engineering—High Tech<br>
   <strong>Diploma:</strong> Bac+2 in Full-Stack Digital Development — OFPPT<br>
   <strong>Previous studies:</strong> Audiovisual
 </p>
