@@ -1,66 +1,58 @@
 <p align="center">
-  <a href="https://github.com/SARAH-SA-KURA">
-    <img width="100%" src="https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_Sim_Banner_Stationary.gif" alt="NASA visualization of a black hole and glowing accretion disk">
-  </a>
+  <img width="100%" src="assets/profile-welcome.svg" alt="Sara says: Oh, you came to visit my profile">
 </p>
 
 <h1 align="center">Sara Abdelwahid</h1>
 
 <p align="center">
   <strong>Computer Engineering student · Full-Stack Developer</strong><br>
-  Morocco
+  Building practical web and desktop apps across Morocco
 </p>
 
 <p align="center">
-  I turn ideas into useful, polished applications—from UX and React interfaces to Laravel APIs, databases, and desktop experiences.
+  <a href="https://nimbly-90jd.onrender.com/"><img src="https://img.shields.io/badge/Resume_builder-Nimbly-f48fb1?style=for-the-badge" alt="Nimbly live app"></a>
+  <a href="https://getcenternest.com/"><img src="https://img.shields.io/badge/Center_management-GetCenterNest-a78bfa?style=for-the-badge" alt="GetCenterNest live app"></a>
+  <a href="https://sara-portfolio-inky.vercel.app/"><img src="https://img.shields.io/badge/Personal_site-Portfolio-78d6b2?style=for-the-badge" alt="Sara portfolio"></a>
 </p>
 
-<h2 align="center">What I build</h2>
+## Featured work
 
-<p align="center">
-  <img width="386" src="https://skillicons.dev/icons?i=react,js,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, HTML, CSS, PHP, Laravel, and Java"><br>
-  <img width="274" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, and Figma">
-</p>
-
-| Area | Technologies and skills |
-| :--- | :--- |
-| **Frontend** | React, JavaScript, HTML, CSS, React Router |
-| **Backend & desktop** | PHP, Laravel, REST APIs, Node.js, Electron |
-| **Databases** | PostgreSQL, Oracle Database, SQL, MySQL, MongoDB |
-| **Programming** | Java, JSP, Servlets, OOP, Python, C |
-| **Networking** | LAN/VLANs, IPv4 subnetting, Cisco Packet Tracer |
-| **Design & workflow** | Figma, UML, wireframes, Git, GitHub, Linux, Agile, Scrum |
-
-<h2 align="center">Featured projects</h2>
-
-| Project | Built with | What it does |
+| Project | Stack | What I built |
 | :--- | :--- | :--- |
-| [Taskflow](https://github.com/SARAH-SA-KURA/Taskflow-app) | JavaScript, Electron | A local desktop to-do app with priorities, categories, due dates, search, sorting, and themes |
-| [Focus Timer](https://github.com/SARAH-SA-KURA/Focus-Timer) | React, Vite | A stopwatch and countdown timer with an always-on-top floating window |
-| [Study App](https://github.com/SARAH-SA-KURA/Study-app-sara-abdelwahid) | React | A focused study tool for organizing learning sessions |
-| [Typing Test](https://github.com/SARAH-SA-KURA/Speed-Typing-Test) | Python | A speed and accuracy typing challenge |
-| [Portfolio](https://github.com/SARAH-SA-KURA/Sara-Portfolio) | React, CSS | A personal portfolio showcasing selected work |
-
-<h2 align="center">Currently exploring</h2>
+| [Nimbly](https://nimbly-90jd.onrender.com/) | TypeScript, React | A resume builder that turns a user's information into polished, structured applications |
+| [GetCenterNest](https://getcenternest.com/) | TypeScript, React | A center-management experience for handling operational and administrative workflows |
+| [Sara Portfolio](https://sara-portfolio-inky.vercel.app/) | HTML, CSS, JavaScript | A personal showcase for my projects and development journey |
+| [Taskflow](https://github.com/SARAH-SA-KURA/Taskflow-app) | JavaScript, Electron | A desktop to-do app with priorities, categories, due dates, filtering, and themes |
+| [Focus Timer](https://github.com/SARAH-SA-KURA/Focus-Timer) | React, Vite | A stopwatch and countdown timer with an always-on-top floating mini window |
 
 <p align="center">
-  Java servlets · Oracle Database · VLAN configuration · AI and data science
+  <img width="100%" src="assets/profile-coding-cat.svg" alt="A coding cat representing life after AI">
 </p>
 
-<h2 align="center">GitHub activity</h2>
+## Tech stack
 
 <p align="center">
-  <img width="100%" alt="Recent GitHub contribution activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SARAH-SA-KURA&amp;theme=dracula">
+  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, TypeScript, HTML, CSS, PHP, Laravel, and Java">
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, and Figma">
+</p>
+
+## Currently learning
+
+- Java servlets and Oracle Database
+- VLAN configuration and computer networking
+- AI and data science foundations
+- Building clearer, more accessible user experiences
+
+## GitHub activity
+
+<p align="center">
+  <img width="48%" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=181126&amp;border_color=f48fb1&amp;text_color=fce8f3&amp;icon_color=f48fb1&amp;ring_color=d67aa4&amp;card_width=495">
+  <img width="48%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;background=FFF9FB&amp;border=F1B0D1&amp;stroke=D9A0B8&amp;ring=C96A99&amp;fire=A83D72&amp;currStreakNum=2D1B2D&amp;sideNums=2D1B2D&amp;currStreakLabel=863A63&amp;sideLabels=503452&amp;dates=745C74">
 </p>
 
 <p align="center">
-  <img width="48%" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=111020&amp;border_color=483452&amp;text_color=FFEAF4&amp;icon_color=FDA6CB&amp;ring_color=ED92BF&amp;card_width=495">
-  <img width="48%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;background=FFF8FC&amp;border=EFD7E4&amp;stroke=DBC5D6&amp;ring=9C416B&amp;fire=BE487D&amp;currStreakNum=301D34&amp;sideNums=301D34&amp;currStreakLabel=863A63&amp;sideLabels=503452&amp;dates=745C74">
-</p>
-
-<p align="center">
-  <img width="440" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;card_width=440&amp;bg_color=111020&amp;border_color=483452&amp;title_color=FDA6CB&amp;text_color=FFEAF4">
+  <img width="440" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;card_width=440&amp;bg_color=181126&amp;border_color=f48fb1&amp;title_color=f48fb1&amp;text_color=fce8f3">
 </p>
 
 <p align="center"><em>“Women belong in every room, including the server room.”</em></p>
-<p align="center"><sub><a href="https://svs.gsfc.nasa.gov/13326/">Black hole visualization</a> by Jeremy Schnittman, NASA Goddard Space Flight Center</sub></p>
