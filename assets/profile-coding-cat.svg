@@ -1,21 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
-  <rect width="1200" height="280" rx="24" fill="#181126"/>
-  <rect x="62" y="46" width="724" height="188" rx="18" fill="#2a2140" stroke="#f1b0d1" stroke-width="4"/>
-  <circle cx="92" cy="76" r="7" fill="#ff8cb8"/>
-  <circle cx="116" cy="76" r="7" fill="#ffd166"/>
-  <circle cx="140" cy="76" r="7" fill="#78d6b2"/>
-  <g fill="#f8edf5" font-family="monospace" font-size="22">
-    <text x="92" y="122">const life = await dreamInCode();</text>
-    <text x="92" y="156" fill="#d9a0ff">if (life.includes("bugs"))</text>
-    <text x="118" y="190" fill="#ffb3cf">  keepShipping();</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="26" fill="#20172b"/>
+  <circle cx="1100" cy="40" r="100" fill="#392741"/>
+  <text x="68" y="112" fill="#fff3f7" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="800">LIFE AFTER AI</text>
+  <text x="70" y="160" fill="#f7b7d0" font-family="Arial, Helvetica, sans-serif" font-size="24">still debugging. still needs snacks.</text>
+  <rect x="75" y="205" width="510" height="62" rx="16" fill="#382943"/>
+  <text x="99" y="244" fill="#f8eaf1" font-family="monospace" font-size="19">while (bug) { coffee++; }</text>
+  <g transform="translate(720 25)">
+    <path d="M114 94 82 35l75 31c28-19 80-19 108 0l74-31-31 59c23 42 17 95-18 126-24 21-55 29-83 29s-59-8-83-29c-35-31-41-84-18-126Z" fill="#e9b46b" stroke="#fff0db" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m115 87 28 31-42-17m236-14-28 31 42-17" fill="#f5d69c" stroke="#fff0db" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M152 137c11-12 30-12 41 0m55 0c11-12 30-12 41 0" fill="none" stroke="#3d2c3b" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="172" cy="145" rx="10" ry="13" fill="#fff"/>
+    <ellipse cx="268" cy="145" rx="10" ry="13" fill="#fff"/>
+    <circle cx="174" cy="148" r="6" fill="#382943"/>
+    <circle cx="266" cy="148" r="6" fill="#382943"/>
+    <path d="m206 169-10 8h20z" fill="#c66b84" stroke="#3d2c3b" stroke-width="3"/>
+    <path d="M205 179c8 9 16 9 24 0" fill="none" stroke="#3d2c3b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M166 203h110v32H166z" fill="#382943"/>
+    <path d="m158 205 20-49 14 46m74 0 17-47 15 50" fill="#fff0db" stroke="#3d2c3b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M201 218h42m-21-19v38" stroke="#f7b7d0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M304 211h68v52h-68z" fill="#f1c8b0" stroke="#fff0db" stroke-width="5"/>
+    <path d="M372 220h13v30h-13" fill="none" stroke="#fff0db" stroke-width="5"/>
+    <path d="M316 201h44m-38-9h32" stroke="#6b422f" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <g transform="translate(850 25)">
-    <ellipse cx="150" cy="190" rx="118" ry="28" fill="#0e0a18"/>
-    <path d="M73 76L43 26l60 23C120 30 180 30 197 49l60-23-30 50c25 47 7 103-47 122H120c-54-19-72-75-47-122z" fill="#c98a64" stroke="#ffe5ed" stroke-width="7"/>
-    <ellipse cx="102" cy="121" rx="19" ry="24" fill="#fff" stroke="#2d1b2d" stroke-width="6"/>
-    <ellipse cx="198" cy="121" rx="19" ry="24" fill="#fff" stroke="#2d1b2d" stroke-width="6"/>
-    <circle cx="106" cy="124" r="7" fill="#2d1b2d"/>
-    <circle cx="194" cy="124" r="7" fill="#2d1b2d"/>
-    <path d="M137 151c9 8 17 8 26 0" fill="none" stroke="#2d1b2d" stroke-width="7" stroke-linecap="round"/>
-  </g>
+  <text x="1074" y="297" text-anchor="middle" fill="#f7b7d0" font-family="Arial, Helvetica, sans-serif" font-size="15">senior snack engineer</text>
 </svg>
