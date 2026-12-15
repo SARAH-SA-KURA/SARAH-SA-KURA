@@ -150,17 +150,17 @@
 <h2 align="center">The Damage Report</h2>
 
 <p align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;theme=tokyonight">
-  <img width="49%" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight">
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;bg_color=fff5f8&amp;border_color=f2b6cd&amp;title_color=b85c86&amp;text_color=654255&amp;icon_color=e58ab0&amp;ring_color=e58ab0">
+  <img width="49%" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;bg_color=fff5f8&amp;border_color=f2b6cd&amp;title_color=b85c86&amp;text_color=654255">
 </p>
 
 <p align="center">
-  <img width="60%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;theme=tokyonight">
+  <img width="60%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;background=FFF5F8&amp;border=F2B6CD&amp;stroke=F2B6CD&amp;ring=E58AB0&amp;fire=D96AA3&amp;currStreakNum=654255&amp;sideNums=654255&amp;currStreakLabel=B85C86&amp;sideLabels=B85C86&amp;dates=8A6679">
 </p>
 
 <h3 align="center">3D contribution calendar</h3>
 <p align="center">
-  <img width="100%" alt="3D GitHub contribution calendar" src="profile-3d-contrib/profile-green.svg">
+  <img width="100%" alt="3D baby-pink GitHub contribution calendar" src="profile-3d-contrib/profile-baby-pink.svg">
 </p>
 
 <h3 align="center">Contribution snake</h3>
