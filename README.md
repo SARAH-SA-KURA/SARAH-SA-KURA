@@ -1,82 +1,33 @@
-<div align="center">
+<p align="center">
+  <img width="100%" alt="Sara Abdelwahid · Full-stack developer" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:FCE7EF,100:EADCF5&amp;height=168&amp;text=Sara%20Abdelwahid&amp;fontColor=55243F&amp;fontSize=46&amp;fontAlignY=42&amp;desc=FULL-STACK%20DEVELOPER&amp;descSize=15&amp;descAlignY=68" />
+</p>
 
-# Hi, I'm Sarah 👩‍💻✨
+<p align="center">
+  <strong>Computer engineering student in Morocco</strong><br/>
+  <a href="https://github.com/SARAH-SA-KURA/Sara-Portfolio">Portfolio code</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA/Focus-Timer">Focus Timer</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA?tab=repositories">All repositories ↗</a>
+</p>
 
-### Full-Stack Developer · Builder of Things · Believer in Women in Tech
+I’m Sara. I like working on both sides of the screen, from sketching a dashboard in Figma to designing the tables behind it. When I design a dashboard, I start by asking, <em>“What does this person need to see first?”</em>
 
-*"Code is the closest thing we have to a superpower — and it belongs to everyone."*
+### ✿ Selected work
 
----
+**Kleevia · Clinic management design**  
+I designed separate dashboards for doctors, receptionists and accountants. A doctor needs a patient’s history, while the person at the front desk needs the next appointment. That difference shaped the layout of each screen.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E91E8C&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Laravel+%2B+PHP+Enthusiast;React+%2B+Node.js+Builder;Women+Who+Code+%F0%9F%92%AA)](https://git.io/typing-svg)
+**Center management · Desktop application**  
+I built and delivered a client application using React for the interface, Laravel and PostgreSQL for the backend, and Electron for the desktop app.
 
-</div>
+**OFPPT holidays · Web calendar**  
+I built a searchable calendar so students can filter school breaks, national holidays and religious holidays in one place.
 
----
+### ✿ My toolkit
 
-## 👩‍💻 About Me
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,php,laravel,mysql,postgres,git,figma&amp;perline=8" alt="React, JavaScript, PHP, Laravel, MySQL, PostgreSQL, Git and Figma" width="360" />
+</p>
 
-- 🌍 Passionate about building **clean, scalable, and impactful** web applications
-- 💡 I believe in **open source**, **accessibility**, and **diversity in tech**
-- 🌱 Always learning — currently diving deeper into **system design** & **cloud architecture**
-- 💬 Ask me about **Laravel**, **React**, or how to get started in tech as a woman
-- 🤝 Open to **collaborations**, **mentoring**, and **interesting projects**
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### 🔥 Backend
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🗄️ Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6B6B?style=for-the-badge&logo=fastapi&logoColor=white)
+I’m currently studying Java servlets and JSP, Oracle databases and computer networks. I’m also exploring research in AI and data science.
 
 ---
 
-
-
-## 💡 Values I Code By
-
-```
-✊  Women belong in every room — including the server room
-🧠  Write code that future-you will thank you for
-🌐  Tech should be accessible, inclusive, and human
-🔁  Keep learning. Keep building. Keep going.
-```
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-E91E8C?style=for-the-badge&logo=firefox&logoColor=white)](https://YOUR_PORTFOLIO.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-</div>
-
----
-
-<div align="center">
-
-*Made with 💖 and lots of coffee by Sarah*
-
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_USERNAME)
-
-</div>
+<p align="center"><em>I care about making tech more welcoming for women. Outside of coding, I crochet.</em></p>
