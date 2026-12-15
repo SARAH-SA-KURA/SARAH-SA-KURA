@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://svs.gsfc.nasa.gov/13326/"><img width="100%" src="https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_Sim_Stationary_WebSize.gif" alt="NASA simulation of light bending around a black hole and its glowing accretion disk"></a>
+  <a href="https://svs.gsfc.nasa.gov/13326/"><img width="100%" src="https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_Sim_Banner_Stationary.gif" alt="NASA simulation of light bending around a black hole and its glowing accretion disk"></a>
 </p>
 
 <h1 align="center">Sara Abdelwahid</h1>
