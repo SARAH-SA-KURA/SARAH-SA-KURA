@@ -33,7 +33,7 @@ I’m studying **Java, Oracle and computer networks**, and exploring research in
 
 <h2 align="center">✧ &nbsp; GitHub activity &nbsp; ✧</h2>
 <p align="center">
-  <a href="https://github.com/SARAH-SA-KURA?tab=overview#js-contribution-activity"><img width="100%" alt="Sara’s recent GitHub contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=SARAH-SA-KURA&amp;bg_color=111020&amp;color=efb8d5&amp;line=ed92bf&amp;point=fff1e8&amp;area_color=995093&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12"></a>
+  <a href="https://github.com/SARAH-SA-KURA?tab=overview#js-contribution-activity"><img width="100%" alt="Sara’s recent GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SARAH-SA-KURA&amp;theme=dracula"></a>
 </p>
 
 <p align="center">
