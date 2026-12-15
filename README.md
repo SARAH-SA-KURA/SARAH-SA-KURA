@@ -1,8 +1,9 @@
-<img src="./sakura-night.svg" width="100%" alt="Sara Abdelwahid under a moonlit sky with falling cherry blossoms">
+<p align="center">
+  <a href="https://svs.gsfc.nasa.gov/13326/"><img width="100%" src="https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_Sim_Stationary_WebSize.gif" alt="NASA simulation of light bending around a black hole and its glowing accretion disk"></a>
+</p>
 
-<h2 align="center">Hi, I’m Sara ✧</h2>
-<p align="center"><strong>Full-stack developer · Computer engineering student</strong><br>Morocco</p>
-<p align="center"><img src="./hello-sakura.svg" width="390" alt="Hello, world!"></p>
+<h1 align="center">Sara Abdelwahid</h1>
+<p align="center"><strong>Full-stack developer &nbsp; · &nbsp; Computer engineering student</strong><br>Morocco</p>
 
 I like taking a project from the first sketch in **Figma** to the **SQL** query behind the screen.
 
@@ -10,7 +11,7 @@ I recently delivered a desktop app for a client using **React, Laravel, PostgreS
 
 <p align="center"><em>I also crochet. Both hobbies involve counting, following patterns and undoing an entire row because I missed one thing.</em></p>
 
-<h2 align="center">✧ &nbsp; Technical skills &nbsp; ✧</h2>
+<h2 align="center">Technical skills</h2>
 
 <p align="center">
   <img width="386" src="https://skillicons.dev/icons?i=react,js,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, HTML, CSS, PHP, Laravel, Java"><br>
@@ -29,7 +30,7 @@ I recently delivered a desktop app for a client using **React, Laravel, PostgreS
 
 **Currently learning** · I’m studying how Java servlets handle web requests, working with Oracle Database and practicing VLAN configuration in Cisco Packet Tracer. I’m also exploring AI and data science research.
 
-<h2 align="center">✧ &nbsp; Explore my projects &nbsp; ✧</h2>
+<h2 align="center">Explore my projects</h2>
 <p align="center">
   <a href="https://github.com/SARAH-SA-KURA/Sara-Portfolio">Portfolio</a> &nbsp; · &nbsp;
   <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> &nbsp; · &nbsp;
@@ -37,7 +38,7 @@ I recently delivered a desktop app for a client using **React, Laravel, PostgreS
   <a href="https://github.com/SARAH-SA-KURA/Speed-Typing-Test">Typing Test</a>
 </p>
 
-<h2 align="center">✧ &nbsp; GitHub activity &nbsp; ✧</h2>
+<h2 align="center">GitHub activity</h2>
 <p align="center">
   <a href="https://github.com/SARAH-SA-KURA?tab=overview#js-contribution-activity"><img width="100%" alt="Sara’s recent GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SARAH-SA-KURA&amp;theme=dracula"></a>
 </p>
@@ -51,4 +52,4 @@ I recently delivered a desktop app for a client using **React, Laravel, PostgreS
 </p>
 
 <p align="center"><em>“Women belong in every room, including the server room.”</em></p>
-<p align="center">✦ &nbsp; ☾ &nbsp; ✦</p>
+<p align="center"><sub><a href="https://svs.gsfc.nasa.gov/13326/">Black hole visualization</a> by Jeremy Schnittman, NASA’s Goddard Space Flight Center</sub></p>
