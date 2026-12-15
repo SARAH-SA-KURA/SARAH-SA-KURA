@@ -1,58 +1,60 @@
 <p align="center">
-  <img width="100%" src="assets/profile-welcome.svg" alt="Sara says: Oh, you came to visit my profile">
+  <img width="100%" src="assets/profile-welcome.svg" alt="Oh, you came to visit Sara's profile—come for the projects, stay for the cats">
 </p>
 
 <h1 align="center">Sara Abdelwahid</h1>
 
 <p align="center">
   <strong>Computer Engineering student · Full-Stack Developer</strong><br>
-  Building practical web and desktop apps across Morocco
+  I like turning everyday problems into useful apps—with thoughtful details and the occasional cat interruption.
 </p>
 
 <p align="center">
-  <a href="https://nimbly-90jd.onrender.com/"><img src="https://img.shields.io/badge/Resume_builder-Nimbly-f48fb1?style=for-the-badge" alt="Nimbly live app"></a>
-  <a href="https://getcenternest.com/"><img src="https://img.shields.io/badge/Center_management-GetCenterNest-a78bfa?style=for-the-badge" alt="GetCenterNest live app"></a>
-  <a href="https://sara-portfolio-inky.vercel.app/"><img src="https://img.shields.io/badge/Personal_site-Portfolio-78d6b2?style=for-the-badge" alt="Sara portfolio"></a>
+  <a href="https://sara-portfolio-inky.vercel.app/">my corner of the internet ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/SARAH-SA-KURA">follow along with my GitHub experiments ↗</a>
 </p>
 
-## Featured work
-
-| Project | Stack | What I built |
-| :--- | :--- | :--- |
-| [Nimbly](https://nimbly-90jd.onrender.com/) | TypeScript, React | A resume builder that turns a user's information into polished, structured applications |
-| [GetCenterNest](https://getcenternest.com/) | TypeScript, React | A center-management experience for handling operational and administrative workflows |
-| [Sara Portfolio](https://sara-portfolio-inky.vercel.app/) | HTML, CSS, JavaScript | A personal showcase for my projects and development journey |
-| [Taskflow](https://github.com/SARAH-SA-KURA/Taskflow-app) | JavaScript, Electron | A desktop to-do app with priorities, categories, due dates, filtering, and themes |
-| [Focus Timer](https://github.com/SARAH-SA-KURA/Focus-Timer) | React, Vite | A stopwatch and countdown timer with an always-on-top floating mini window |
+<h2 align="center">Things I've been making</h2>
+<p align="center"><sub>Three live projects, three different problems I wanted to solve.</sub></p>
 
 <p align="center">
-  <img width="100%" src="assets/profile-coding-cat.svg" alt="A coding cat representing life after AI">
+  <a href="https://nimbly-90jd.onrender.com/"><img width="32%" src="assets/project-nimbly.svg" alt="Nimbly, a resume builder"></a>
+  <a href="https://getcenternest.com/"><img width="32%" src="assets/project-centernest.svg" alt="GetCenterNest, center management"></a>
+  <a href="https://sara-portfolio-inky.vercel.app/"><img width="32%" src="assets/project-portfolio.svg" alt="Sara's personal portfolio"></a>
 </p>
 
-## Tech stack
+<p align="center">
+  <strong><a href="https://nimbly-90jd.onrender.com/">Nimbly</a></strong> · Resume builder
+  &nbsp;&nbsp; <strong><a href="https://getcenternest.com/">GetCenterNest</a></strong> · Center management
+  &nbsp;&nbsp; <strong><a href="https://sara-portfolio-inky.vercel.app/">Portfolio</a></strong> · A little bit of everything
+</p>
 
+<p align="center">
+  Still tinkering: <a href="https://github.com/SARAH-SA-KURA/Focus-Timer">Focus Timer</a> ·
+  <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> ·
+  <a href="https://github.com/SARAH-SA-KURA/Speed-Typing-Test">Speed Typing Test</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="assets/profile-coding-cat.svg" alt="A cat at a laptop with coffee: Life after AI, still debugging and still needs snacks">
+</p>
+
+<h2 align="center">My current toolbox</h2>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, TypeScript, HTML, CSS, PHP, Laravel, and Java">
   <br>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, and Figma">
 </p>
 
-## Currently learning
-
-- Java servlets and Oracle Database
-- VLAN configuration and computer networking
-- AI and data science foundations
-- Building clearer, more accessible user experiences
-
-## GitHub activity
-
 <p align="center">
-  <img width="48%" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=181126&amp;border_color=f48fb1&amp;text_color=fce8f3&amp;icon_color=f48fb1&amp;ring_color=d67aa4&amp;card_width=495">
-  <img width="48%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;background=FFF9FB&amp;border=F1B0D1&amp;stroke=D9A0B8&amp;ring=C96A99&amp;fire=A83D72&amp;currStreakNum=2D1B2D&amp;sideNums=2D1B2D&amp;currStreakLabel=863A63&amp;sideLabels=503452&amp;dates=745C74">
+  Lately learning Java servlets, Oracle Database, networking, and how to make software feel a little more human.
 </p>
 
+<h2 align="center">Proof I leave the cat photos sometimes</h2>
 <p align="center">
-  <img width="440" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;card_width=440&amp;bg_color=181126&amp;border_color=f48fb1&amp;title_color=f48fb1&amp;text_color=fce8f3">
+  <img width="48%" alt="GitHub activity and contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SARAH-SA-KURA&amp;theme=dracula">
+  <img width="48%" alt="Most used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=6&amp;card_width=440&amp;bg_color=181126&amp;border_color=f48fb1&amp;title_color=f48fb1&amp;text_color=fce8f3">
 </p>
 
-<p align="center"><em>“Women belong in every room, including the server room.”</em></p>
+<p align="center"><em>Currently accepting new ideas, good bugs (if those exist), and cat pictures.</em></p>
