@@ -1,60 +1,202 @@
 <p align="center">
-  <img width="100%" src="assets/profile-welcome.svg" alt="Oh, you came to visit Sara's profile—come for the projects, stay for the cats">
+  <img width="100%" src="assets/For_facebook.jpg" alt="Oh you came to visit my profile!">
 </p>
+
+<p align="center"><strong>Her majesty lost CTRL.</strong></p>
 
 <h1 align="center">Sara Abdelwahid</h1>
+<p align="center">Computer Engineering student · Full-Stack Developer · Morocco</p>
+
+<h2 align="center">Her Majesty's documentation</h2>
+
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <p>A software engineer in progress with 99 open tabs, unlimited curiosity, and limited RAM. Currently studying computer engineering, surviving Java, negotiating with Oracle, and dreaming about AI &amp; data science.</p>
+      <p>My hobbies include creating bugs, questioning everything, and planning world domination before finishing my assignments.</p>
+      <p><strong>Status:</strong> Still compiling...</p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img width="100%" src="assets/cat.jpg" alt="A very stressed cat in front of a laptop, hard at work">
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">My Partners in Crime</h2>
+<p align="center"><em>A suspiciously large toolkit for someone with limited RAM.</em></p>
+
+<details>
+  <summary><strong>01. Programming languages</strong></summary>
+
+- JavaScript · TypeScript · Python · Java · C · PHP · SQL
+</details>
+
+<details>
+  <summary><strong>02. Frontend development</strong></summary>
+
+- HTML5 · CSS3 · React.js · Vite · Tailwind CSS · Bootstrap · jQuery
+- Styled Components · React Router · React Query · Axios
+</details>
+
+<details>
+  <summary><strong>03. Backend development</strong></summary>
+
+- Node.js · Express.js · NestJS · Laravel · PHP OOP
+- JSP · Java Servlets · PDO · Prisma ORM · REST APIs · Socket.io · BullMQ
+</details>
+
+<details>
+  <summary><strong>04. Databases</strong></summary>
+
+- MySQL · PostgreSQL · MongoDB · Oracle Database · Redis · PyMongo
+</details>
+
+<details>
+  <summary><strong>05. Desktop development</strong></summary>
+
+- Electron.js
+</details>
+
+<details>
+  <summary><strong>06. Cloud, hosting &amp; deployment</strong></summary>
+
+- Vercel · Railway · Cloudflare R2 · Replit · Microsoft Azure (exploration)
+</details>
+
+<details>
+  <summary><strong>07. Development &amp; DevOps tools</strong></summary>
+
+- Visual Studio Code · Git · GitHub · GitHub Actions · SonarQube
+- XAMPP · npm · Markdown
+</details>
+
+<details>
+  <summary><strong>08. Authentication &amp; security</strong></summary>
+
+- JWT · OAuth 2.0
+</details>
+
+<details>
+  <summary><strong>09. Artificial intelligence</strong></summary>
+
+- ChatGPT · Claude · Claude Code · Gemini · GitHub Copilot · Replit Agent
+- OpenAI API · Groq · FAL AI
+</details>
+
+<details>
+  <summary><strong>10. UI/UX design</strong></summary>
+
+- Figma · Adobe XD · Wireframing · Prototyping · Design Systems · Responsive Design
+</details>
+
+<details>
+  <summary><strong>11. Networking</strong></summary>
+
+- Cisco Packet Tracer · LAN · VLAN · IPv4 · TCP/IP · Subnetting
+</details>
+
+<details>
+  <summary><strong>12. Software engineering</strong></summary>
+
+- UML · MVC Architecture · Object-Oriented Programming
+- Agile · Scrum · Jira · Microsoft Planner
+</details>
+
+<details>
+  <summary><strong>13. Multimedia &amp; integrations</strong></summary>
+
+- FFmpeg · YouTube integrations · TikTok integrations · Google integrations
+</details>
+
+<details>
+  <summary><strong>14. Operating systems</strong></summary>
+
+- Windows · Linux
+</details>
+
+<details>
+  <summary><strong>15. Productivity tools</strong></summary>
+
+- Microsoft Excel · Microsoft Word · Microsoft PowerPoint
+</details>
+
+<h2 align="center">Academic Survival Mode</h2>
 
 <p align="center">
-  <strong>Computer Engineering student · Full-Stack Developer</strong><br>
-  I like turning everyday problems into useful apps—with thoughtful details and the occasional cat interruption.
+  <strong>Current:</strong> Licence in Computer Engineering — High Tech<br>
+  <strong>Diploma:</strong> Bac+2 in Full-Stack Digital Development — OFPPT<br>
+  <strong>Previous studies:</strong> Audiovisual
 </p>
 
+<h2 align="center">Evidence of My Crimes</h2>
+<p align="center"><em>Turning curiosity, creativity, and questionable decisions into software.</em></p>
+
+<p>My creations include <strong>CenterNest</strong>, a SaaS platform for training centre management; <strong>Nimbly</strong>, one of my software development projects; <strong>Kleevia</strong>, a smart clinic management concept; <strong>Learnex</strong>, an educational platform; <strong>AdSpace</strong>, my internship project; and my personal portfolio.</p>
+
+<p>I've also worked on an OFPPT Holidays Calendar, a pharmacy management system, and several UI/UX design projects.</p>
+
+<p>From designing interfaces to building full-stack applications, I'm constantly experimenting, learning, and creating.</p>
+
+<p align="center"><em>No bugs were harmed during development. They multiplied.</em></p>
+
 <p align="center">
-  <a href="https://sara-portfolio-inky.vercel.app/">my corner of the internet ↗</a>
+  <a href="https://getcenternest.com/">CenterNest ↗</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/SARAH-SA-KURA">follow along with my GitHub experiments ↗</a>
+  <a href="https://nimbly-90jd.onrender.com/">Nimbly ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://sara-portfolio-inky.vercel.app/">My Portfolio ↗</a>
 </p>
 
-<h2 align="center">Things I've been making</h2>
-<p align="center"><sub>Three live projects, three different problems I wanted to solve.</sub></p>
+<h2 align="center">The Damage Report</h2>
 
 <p align="center">
-  <a href="https://nimbly-90jd.onrender.com/"><img width="32%" src="assets/project-nimbly.svg" alt="Nimbly, a resume builder"></a>
-  <a href="https://getcenternest.com/"><img width="32%" src="assets/project-centernest.svg" alt="GetCenterNest, center management"></a>
-  <a href="https://sara-portfolio-inky.vercel.app/"><img width="32%" src="assets/project-portfolio.svg" alt="Sara's personal portfolio"></a>
-</p>
-
-<p align="center">
-  <strong><a href="https://nimbly-90jd.onrender.com/">Nimbly</a></strong> · Resume builder
-  &nbsp;&nbsp; <strong><a href="https://getcenternest.com/">GetCenterNest</a></strong> · Center management
-  &nbsp;&nbsp; <strong><a href="https://sara-portfolio-inky.vercel.app/">Portfolio</a></strong> · A little bit of everything
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=SARAH-SA-KURA&amp;show_icons=true&amp;hide_title=true&amp;theme=tokyonight">
+  <img width="49%" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight">
 </p>
 
 <p align="center">
-  Still tinkering: <a href="https://github.com/SARAH-SA-KURA/Focus-Timer">Focus Timer</a> ·
-  <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> ·
-  <a href="https://github.com/SARAH-SA-KURA/Speed-Typing-Test">Speed Typing Test</a>
+  <img width="60%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SARAH-SA-KURA&amp;theme=tokyonight">
 </p>
+
+<h3 align="center">3D contribution calendar</h3>
+<p align="center">
+  <img width="100%" alt="3D GitHub contribution calendar" src="profile-3d-contrib/profile-green.svg">
+</p>
+
+<h3 align="center">Contribution snake</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SARAH-SA-KURA/SARAH-SA-KURA/output/github-contribution-snake-dark.svg">
+    <img alt="A snake winding across my GitHub contribution calendar" src="https://raw.githubusercontent.com/SARAH-SA-KURA/SARAH-SA-KURA/output/github-contribution-snake.svg">
+  </picture>
+</p>
+
+<h2 align="center">System Specifications</h2>
 
 <p align="center">
-  <img width="100%" src="assets/profile-coding-cat.svg" alt="A cat at a laptop with coffee: Life after AI, still debugging and still needs snacks">
+  <code>Curiosity: Unlimited</code> &nbsp; · &nbsp;
+  <code>RAM: Insufficient</code> &nbsp; · &nbsp;
+  <code>Patience: Deprecated</code> &nbsp; · &nbsp;
+  <code>Ambition: Overflow</code><br>
+  <code>Sleep: Optional</code> &nbsp; · &nbsp;
+  <code>Bugs: Inherited</code> &nbsp; · &nbsp;
+  <code>Future: Under construction</code>
 </p>
 
-<h2 align="center">My current toolbox</h2>
+<h2 align="center">Summon Her Majesty</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, TypeScript, HTML, CSS, PHP, Laravel, and Java">
-  <br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, and Figma">
+  <a href="https://www.linkedin.com/in/sara-abdelwahid-937a50278/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:abdelwahidsara@gmail.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="https://sara-portfolio-inky.vercel.app/">Portfolio</a>
 </p>
 
+<h2 align="center">Witnesses of Chaos</h2>
 <p align="center">
-  Lately learning Java servlets, Oracle Database, networking, and how to make software feel a little more human.
+  <img src="https://komarev.com/ghpvc/?username=SARAH-SA-KURA&amp;label=profile%20visitors&amp;color=ff69b4&amp;style=flat" alt="Profile visitor counter">
 </p>
+<p align="center"><em>You have officially witnessed the chaos.</em></p>
 
-<h2 align="center">Proof I leave the cat photos sometimes</h2>
-<p align="center">
-  <img width="48%" alt="GitHub activity and contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SARAH-SA-KURA&amp;theme=dracula">
-  <img width="48%" alt="Most used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SARAH-SA-KURA&amp;layout=compact&amp;langs_count=6&amp;card_width=440&amp;bg_color=181126&amp;border_color=f48fb1&amp;title_color=f48fb1&amp;text_color=fce8f3">
-</p>
-
-<p align="center"><em>Currently accepting new ideas, good bugs (if those exist), and cat pictures.</em></p>
+<h2 align="center">End of Transmission</h2>
+<p align="center"><em>May your code compile and your bugs be undocumented.</em></p>
