@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="24" fill="#f0ecff"/>
+  <circle cx="564" cy="41" r="92" fill="#ded5ff"/>
+  <rect x="348" y="58" width="228" height="180" rx="14" fill="#fff" stroke="#4d3d6c" stroke-width="5"/>
+  <rect x="348" y="58" width="228" height="36" rx="12" fill="#67518b"/>
+  <circle cx="369" cy="76" r="5" fill="#f9d5a7"/>
+  <circle cx="386" cy="76" r="5" fill="#e9c0dc"/>
+  <rect x="369" y="110" width="82" height="48" rx="8" fill="#f6e8f0"/>
+  <rect x="465" y="110" width="88" height="48" rx="8" fill="#e7e1fb"/>
+  <rect x="369" y="173" width="184" height="10" rx="5" fill="#ded5e9"/>
+  <rect x="369" y="192" width="145" height="10" rx="5" fill="#ded5e9"/>
+  <circle cx="408" cy="132" r="10" fill="#ce82a8"/>
+  <path d="M393 150c2-13 28-13 30 0" fill="#ce82a8"/>
+  <path d="M479 137h61" stroke="#937dc0" stroke-width="7" stroke-linecap="round"/>
+  <text x="48" y="95" fill="#34253f" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="800">GetCenterNest</text>
+  <text x="50" y="133" fill="#67577c" font-family="Arial, Helvetica, sans-serif" font-size="17">Less admin. More room to grow.</text>
+  <rect x="49" y="168" width="172" height="32" rx="16" fill="#fff" stroke="#d4c9f3"/>
+  <text x="135" y="189" text-anchor="middle" fill="#67577c" font-family="Arial, Helvetica, sans-serif" font-size="14">CENTER MANAGEMENT</text>
+  <text x="50" y="250" fill="#725aa5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">CLICK TO VISIT ↗</text>
+</svg>
