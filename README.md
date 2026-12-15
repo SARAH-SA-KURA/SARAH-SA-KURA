@@ -1,33 +1,35 @@
+<img src="./sakura-night.svg" width="100%" alt="Sara Abdelwahid under a moonlit sky with falling cherry blossoms">
+
+<h2 align="center">Hi, I’m Sara ✧</h2>
+<p align="center"><strong>Full-stack developer · Computer engineering student</strong><br>Morocco</p>
+<p align="center"><img src="./hello-sakura.svg" width="390" alt="Hello, world!"></p>
+
+### 🌙 whoami
+
+I build web and desktop apps with **React and Laravel**. My favorite part is figuring out what belongs on a screen and how the data behind it should fit together.
+
+For Kleevia, a clinic management design, I sketched the same workday from three perspectives. A receptionist needs to see who’s next, a doctor needs a patient’s history, and an accountant needs to know which bills are still open. That gave me three different starting points for the dashboards.
+
+I’m studying **Java, Oracle and computer networks**, and exploring research in **AI and data science**. Away from my laptop, I like turning a single strand of yarn into something I can wear.
+
+<h2 align="center">✧ &nbsp; My toolkit &nbsp; ✧</h2>
 <p align="center">
-  <img width="100%" alt="Sara Abdelwahid · Full-stack developer" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:FCE7EF,100:EADCF5&amp;height=168&amp;text=Sara%20Abdelwahid&amp;fontColor=55243F&amp;fontSize=46&amp;fontAlignY=42&amp;desc=FULL-STACK%20DEVELOPER&amp;descSize=15&amp;descAlignY=68" />
+  <img width="386" src="https://skillicons.dev/icons?i=react,js,html,css,php,laravel,java&amp;theme=dark" alt="React, JavaScript, HTML, CSS, PHP, Laravel, Java"><br>
+  <img width="274" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,figma&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, Git, Figma">
 </p>
 
+<h2 align="center">✧ &nbsp; Explore my projects &nbsp; ✧</h2>
 <p align="center">
-  <strong>Computer engineering student in Morocco</strong><br/>
-  <a href="https://github.com/SARAH-SA-KURA/Sara-Portfolio">Portfolio code</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA/Focus-Timer">Focus Timer</a> &nbsp; · &nbsp; <a href="https://github.com/SARAH-SA-KURA?tab=repositories">All repositories ↗</a>
+  <a href="https://github.com/SARAH-SA-KURA/Sara-Portfolio">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SARAH-SA-KURA/Taskflow-app">Taskflow</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SARAH-SA-KURA/Focus-Timer">Focus Timer</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SARAH-SA-KURA/Speed-Typing-Test">Typing Test</a>
 </p>
 
-I’m Sara. I like working on both sides of the screen, from sketching a dashboard in Figma to designing the tables behind it. When I design a dashboard, I start by asking, <em>“What does this person need to see first?”</em>
-
-### ✿ Selected work
-
-**Kleevia · Clinic management design**  
-I designed separate dashboards for doctors, receptionists and accountants. A doctor needs a patient’s history, while the person at the front desk needs the next appointment. That difference shaped the layout of each screen.
-
-**Center management · Desktop application**  
-I built and delivered a client application using React for the interface, Laravel and PostgreSQL for the backend, and Electron for the desktop app.
-
-**OFPPT holidays · Web calendar**  
-I built a searchable calendar so students can filter school breaks, national holidays and religious holidays in one place.
-
-### ✿ My toolkit
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,php,laravel,mysql,postgres,git,figma&amp;perline=8" alt="React, JavaScript, PHP, Laravel, MySQL, PostgreSQL, Git and Figma" width="360" />
+<h2 align="center">✧ &nbsp; GitHub activity &nbsp; ✧</h2>
+<p align="center">
+  <a href="https://github.com/SARAH-SA-KURA?tab=overview#js-contribution-activity"><img width="100%" alt="Sara’s recent GitHub contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=SARAH-SA-KURA&amp;bg_color=111020&amp;color=efb8d5&amp;line=ed92bf&amp;point=fff1e8&amp;area_color=995093&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12"></a>
 </p>
 
-I’m currently studying Java servlets and JSP, Oracle databases and computer networks. I’m also exploring research in AI and data science.
-
----
-
-<p align="center"><em>I care about making tech more welcoming for women. Outside of coding, I crochet.</em></p>
+<p align="center"><em>“Women belong in every room, including the server room.”</em></p>
+<p align="center">✦ &nbsp; ☾ &nbsp; ✦</p>
